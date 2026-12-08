@@ -1,0 +1,6 @@
+{
+  "name": "Unimestre — Portal Financeiro ISPTEC",
+  "description": "Portal académico e financeiro Unimestre Gestão Superior para consulta de propinas pendentes, liquidadas e comprovativos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
